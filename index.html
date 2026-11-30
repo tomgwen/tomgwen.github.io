@@ -327,6 +327,8 @@
     letter-spacing: 0.04em;
   }
 
+  .project-sub a { color: inherit; text-decoration: underline; }
+
   /* ============ PRINT ============ */
   @media print {
     html, body { background: white; }
@@ -418,6 +420,22 @@
 
     <div class="project">
       <div class="project-head">
+        <div class="project-title">啾啾啾 — 法文／多益／托福學習網站</div>
+        <div class="project-meta">2026 ／ 個人專案．與 AI 協作開發</div>
+      </div>
+      <div class="project-sub"><a href="https://jiujiujiu-delta.vercel.app">jiujiujiu-delta.vercel.app</a>．JavaScript．three.js．Vercel．Supabase</div>
+      <div class="project-body">
+        <ul>
+          <li><strong>產品：</strong>一頁式學習網站，涵蓋法文課程與題庫、多益／托福與閱讀筆記；用 three.js 做可走動的 3D 咖啡書房，加上專注計時與像素陪讀寵物，讓練習更容易持續。</li>
+          <li><strong>資料管道：</strong>Vercel 排程每晚彙整每位學生在 Supabase 的學習紀錄（答題數、正確率、錯字、學習時間），自動用 LINE 傳日報給老師。</li>
+          <li><strong>隱私設計：</strong>學生以 Google 登入、比對名單並同意後才開始回報；金鑰只放在環境變數。</li>
+          <li><strong>AI 協作：</strong>與 AI coding agent 協作完成前後端程式；美術素材以 AI 生成後自行編修。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
         <div class="project-title">Kaggle 泰坦尼克號生存預測</div>
         <div class="project-meta">2025 — 2026 ／ Solo</div>
       </div>
@@ -472,13 +490,13 @@
       <div class="skill-value">
         <span class="tag">Python（pandas, numpy, Altair, Streamlit, pytest）</span>
         <span class="tag">R（ggplot2, dplyr）</span>
-        <span class="tag">JavaScript</span>
+        <span class="tag">JavaScript（three.js）</span>
         <span class="tag">JAVA</span>
       </div>
       <div class="skill-label">分析方法</div>
       <div class="skill-value">EDA．敘述統計．假設檢定（Z／t）．羅吉斯迴歸．回測．蒙地卡羅模擬．資料視覺化與儀表板</div>
       <div class="skill-label">工具</div>
-      <div class="skill-value">Git ／ GitHub．Jupyter．Google Colab．Adobe Illustrator</div>
+      <div class="skill-value">Git ／ GitHub．Jupyter．Google Colab．Vercel．Supabase．Adobe Illustrator</div>
       <div class="skill-label">語言</div>
       <div class="skill-value">中文（母語）．英文（精熟，托福新制準備中，目標 5.5）．法文（A2，赴法交換準備中）</div>
     </div>
@@ -507,7 +525,7 @@
   </section>
 
   <div class="footer">
-    Bronwin&nbsp;·&nbsp;Tung-Wen Jing &nbsp;｜&nbsp; Last Updated · November 2026
+    Bronwin&nbsp;·&nbsp;Tung-Wen Jing &nbsp;｜&nbsp; Last Updated · December 2026
   </div>
 
 </div>
